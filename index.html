@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="light">
 <style>html,body{margin:0}</style>
 </head>
 <body>
@@ -12,9 +12,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <style>
 /* Layout: header, region and store filters, store cards, then map beside live lists */
-:root{--bg:#f5f6f8;--card:#fff;--line:#e4e7ec;--fg:#111827;--fg2:#4b5563;--fg3:#6b7280;--accent:#4338ca;--accent-bg:#eef2ff;--ok:#15803d;--ok-bg:#dcfce7;--warn:#b45309;--warn-bg:#fef3c7;--bad:#dc2626;--bad-bg:#fee2e2;--map:#eef1f5;--grid:#dde2e9;--font:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1218;--card:#171b23;--line:#262c37;--fg:#eef0f4;--fg2:#b4bbc8;--fg3:#8d95a5;--accent:#a5b4fc;--accent-bg:#1f2540;--ok:#4ade80;--ok-bg:#12301f;--warn:#fbbf24;--warn-bg:#3a2e10;--bad:#f87171;--bad-bg:#3a1a1c;--map:#131821;--grid:#232a35;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0f1218;--card:#171b23;--line:#262c37;--fg:#eef0f4;--fg2:#b4bbc8;--fg3:#8d95a5;--accent:#a5b4fc;--accent-bg:#1f2540;--ok:#4ade80;--ok-bg:#12301f;--warn:#fbbf24;--warn-bg:#3a2e10;--bad:#f87171;--bad-bg:#3a1a1c;--map:#131821;--grid:#232a35;color-scheme:dark}
+:root{color-scheme:light;--bg:#f5f6f8;--card:#fff;--line:#e4e7ec;--fg:#111827;--fg2:#4b5563;--fg3:#6b7280;--accent:#4338ca;--accent-bg:#eef2ff;--ok:#15803d;--ok-bg:#dcfce7;--warn:#b45309;--warn-bg:#fef3c7;--bad:#dc2626;--bad-bg:#fee2e2;--map:#eef1f5;--grid:#dde2e9;--font:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--fg);font-family:var(--font);font-size:14px;line-height:1.45;padding-block:32px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1060px;margin:0 auto}
